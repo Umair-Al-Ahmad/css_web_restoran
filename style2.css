@@ -1,0 +1,72 @@
+/* Body */
+body {
+  background-color: rgb(217, 225, 230);
+}
+
+/* HEADER */
+/* Logo Ketengah */
+.logo {
+  text-align: center;
+}
+
+.logo img {
+  width: 100px;
+}
+
+.judul {
+  text-align: center;
+}
+
+.moto {
+  text-align: center;
+  font-style: italic;
+}
+
+/* Navigasi */
+.navigasi {
+  text-align: center;
+}
+
+.navigasi a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.navigasi a:hover {
+  color: rgb(33, 14, 243);
+}
+
+/* Hubungi */
+.hubungi h2 {
+  text-align: center;
+}
+
+.hubungi p{
+  font-weight: bold;
+}
+
+/* Layanan */
+.layanan p {
+  text-align: center;
+}
+
+.sosmed {
+  text-align: center;
+}
+
+.sosmed a {
+  color: black;
+  text-decoration: none;
+}
+
+.sosmed a:hover{
+  color: blue;
+}
+
+/* Footer */
+footer{
+  text-align: center;
+  padding: 10px;
+}

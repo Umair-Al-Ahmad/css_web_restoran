@@ -1,0 +1,85 @@
+/* Body */
+body {
+  background-color: lightyellow;
+}
+
+/* HEADER */
+/* Logo Ketengah */
+.logo {
+  text-align: center;
+}
+
+.logo img {
+  width: 100px;
+}
+
+.judul {
+  text-align: center;
+}
+
+.moto {
+  text-align: center;
+  font-style: italic;
+}
+
+/* Navigasi */
+.navigasi {
+  text-align: center;
+}
+
+.navigasi a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin: 10px; /* agar tidak saling berdempetan*/
+}
+
+.navigasi a:hover {
+  color: rgb(33, 14, 243);
+}
+
+/* Tentang Restoran Kami */
+.tentang {
+  text-align: center;
+}
+
+.tentang p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+
+.tentang img {
+  width: 300px;
+}
+
+/* Layanan Kami */
+.layanan h2 {
+  text-align: left;
+}
+
+.layanan ul {
+  text-align: left;
+}
+
+.layanan p {
+  text-align: center;
+}
+
+.sosmed {
+  text-align: center;
+}
+
+.sosmed a {
+  text-decoration: none;
+  color: rgb(8, 17, 30);
+}
+
+.sosmed a:hover {
+  color: aquamarine;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+}

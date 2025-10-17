@@ -1,0 +1,110 @@
+/* Body */
+body {
+  background-color: #f0fff0;
+}
+
+/* HEADER */
+/* Logo Ketengah */
+.logo {
+  text-align: center;
+}
+
+.logo img {
+  width: 100px;
+}
+
+.judul {
+  text-align: center;
+}
+
+.moto {
+  text-align: center;
+  font-style: italic;
+}
+
+/* Navigasi */
+.navigasi {
+  text-align: center;
+}
+
+.navigasi a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.navigasi a:hover {
+  color: rgb(33, 14, 243);
+}
+
+/* Menu Makanan */
+.menu-makanan {
+  text-align: center;
+}
+
+.menu-makanan h3,
+.menu-makanan h4 {
+  text-align: center;
+}
+
+.menu-makanan table {
+  /* membuat tabel menjadi ketengah */
+  border-collapse: collapse;
+  margin: auto; /*agar ketengah*/
+}
+
+.menu-makanan table th, .menu-makanan table td {
+  border: 2px solid rgb(10, 10, 10);
+  padding: 15px; /* besar kotak*/
+  text-align: center;
+}
+
+.menu-makanan img {
+  width: 100px;
+}
+
+/* Menu Minuman */
+.menu-minuman h3,
+h4 {
+  text-align: center;
+}
+
+.menu-minuman table {
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+.menu-minuman table th, .menu-minuman table td {
+  border: 2px solid #0f0f0f;
+  padding: 15px;
+  text-align: center;
+}
+
+.menu-minuman img {
+  width: 100px;
+}
+
+/* Layanan */
+.layanan p {
+  text-align: center;
+}
+
+.sosmed {
+  text-align: center;
+}
+
+.sosmed a {
+  text-decoration: none;
+  color: black;
+}
+
+.sosmed a:hover{
+  color: #2413bb;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+}
